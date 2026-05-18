@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1779125922 source:c:\users\sunny\onedrive\desktop\projects\programming\c\snakegame\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<windows.h>
+
