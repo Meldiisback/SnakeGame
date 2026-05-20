@@ -29,9 +29,6 @@ int main()
     int incordec=0;
     snak[0][0]=24;
     snak[0][1]=9;
-    y=1;
-    for(;y<1000;y++)
-        snak[y][0]=50;
     int changed=0;
     int dir[2]={0,0};
     int death=0;
@@ -131,8 +128,6 @@ int main()
                         snak[y][1]=9;
                         screen[snak[y][1]][snak[y][0]]='s';
                     }
-                    else
-                        snak[y][0]=50;
                 }
                 size=1;
                 head=0;
